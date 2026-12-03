@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timer Sederhana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Timer Sederhana</h1>
+
+    <div class="dial">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <circle class="track" cx="100" cy="100" r="90"></circle>
+        <circle class="bar" id="bar" cx="100" cy="100" r="90"></circle>
+      </svg>
+      <div class="time" id="display" role="timer" aria-live="off">05:00</div>
+    </div>
+
+    <p class="status" id="status" aria-live="polite">Pilih durasi, lalu tekan Mulai.</p>
+
+    <div class="presets" id="presets">
+      <button type="button" data-min="1">1 menit</button>
+      <button type="button" data-min="5" class="active">5 menit</button>
+      <button type="button" data-min="10">10 menit</button>
+      <button type="button" data-min="25">25 menit</button>
+    </div>
+
+    <div class="custom">
+      <label for="minutes">Durasi sendiri (menit)</label>
+      <input id="minutes" type="number" min="1" max="999" inputmode="numeric" placeholder="mis. 15">
+      <button type="button" id="set">Atur</button>
+    </div>
+
+    <div class="controls">
+      <button type="button" id="start" class="primary">Mulai</button>
+      <button type="button" id="reset">Ulangi</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
